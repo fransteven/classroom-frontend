@@ -36,7 +36,7 @@ function App() {
               resources={[
                 {
                   name: "dashboard",
-                  list: "list",
+                  list: "/list",
                   meta: { label: "Home", icon: <Home /> },
                 },
                 {
@@ -56,7 +56,7 @@ function App() {
                   <Route path="/" element={<Dashboard />} />
                   <Route path="subjects">
                     <Route index element={<SubjectsList/>}/>
-                    <Route path="/create" element={<SubjectsCreate/>}/>
+                    <Route path="/subjects/create" element={<SubjectsCreate/>}/>
                   </Route>
                 </Route>
               </Routes>
