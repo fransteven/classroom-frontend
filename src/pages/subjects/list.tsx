@@ -15,6 +15,8 @@ import { useMemo, useState } from "react"
 const SubjectsList = () => {
   const [searchQuery, setSearchQuery] = useState('')
   const [selectedDepartment, setSelectedDepartment] = useState('all')
+  console.log(selectedDepartment)
+
 
   const departmentsFilters = selectedDepartment === 'all' ? []:[
     {field:'department', operator: 'eq' as const, value: selectedDepartment }
